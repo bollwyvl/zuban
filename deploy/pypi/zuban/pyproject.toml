@@ -63,3 +63,4 @@ include = [
     "zuban/third_party/django-stubs/LICENSE.md",
     "zuban/third_party/django-stubs/README.md",
 ]
+sdist-generator = "git"  # https://github.com/PyO3/maturin/issues/2609
